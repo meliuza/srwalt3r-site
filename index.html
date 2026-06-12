@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="script.js"></script>
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">SrWalt3R</div>
+        <p>ദ്ദി◝ ⩊ ◜.ᐟ</p>
+        <button class="menu-btn">☰</button>
+        <div class="nav-links">
+            <a href="index.html">Início</a>
+            <a href="achadinhos copy.html">Achadinhos</a>
+        </div>
+    </nav>
+
+  <header>
+      <div class="container">
+        <img  src="1000000726_44cce043f3c3cb1b8449f7462e679843-21_03_2025, 20_24_04.png" alt="Perfil">
+        <h1>SrWalt3R</h1>
+      </div>
+
+      <div class="button-social">
+        <button class="social-button">YOUTUBE</button>
+        <button class="social-button">YOUTUBE 2</button>
+        <button class="social-button">INSTAGRAM</button>
+        <button class="social-button">TIKTOK</button>
+      </div>
+  </header>
+
+    <script>
+        const menuBtn = document.querySelector(".menu-btn");
+        const navLinks = document.querySelector(".nav-links");
+
+        menuBtn.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+        });
+    </script>
+
+</body>
+</html>
